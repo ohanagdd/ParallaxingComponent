@@ -106,5 +106,5 @@ MonoBehaviour:
   m_EditorClassIdentifier: Assembly-CSharp::Parallaxing
   timeUntilMove: 0
   speed: -1
-  minX: -12
-  startX: 13
+  minX: -15
+  startX: 14
