@@ -1,0 +1,30 @@
+using UnityEngine;
+
+public class Parallaxing : MonoBehaviour
+{
+    [SerializeField] private float timeUntilMove = 5f;
+    [SerializeField] private float speed; // the speed to move at, set negative to move from right to left
+    [SerializeField] private float minX; // at what point does the cloud teleport to the startX
+    [SerializeField] private float startX; // the point to teleport to when the cloud loops
+
+    void Update()
+    {
+        if (transform.position.x <= minX)
+        {
+            transform.position = new Vector3(startX, transform.position.y, transform.position.z);
+            //Debug.Log("looping at x: " + transform.position.x);
+        }
+        if (Time.time > timeUntilMove)
+        {
+            MoveCloud();
+        }
+        //Debug.Log("X Pos: " + transform.position.x);
+    }
+
+    private void MoveCloud()
+    {
+        Vector3 moveDir = new Vector3(speed, 0, 0); // create a vector to add to the position
+        transform.position += moveDir * Time.deltaTime; // add the move direction vector to the position multiplied by deltatime
+    }
+
+}
