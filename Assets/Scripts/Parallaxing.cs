@@ -4,7 +4,7 @@ public class Parallaxing : MonoBehaviour
 {
     [SerializeField] private float timeUntilMove = 5f;// used if need the object moving to have a delay
     [SerializeField] private float speed; // the speed to move at, set negative to move from right to left
-    [SerializeField] private float minX; // at what point does the cloud teleport to the startX
+    [SerializeField] private float minX; // setting the position that the cloud teleports to the startX
     [SerializeField] private float startX; // the point to teleport to when the cloud loops back (startingpoint after animation)
 
     void Update()
