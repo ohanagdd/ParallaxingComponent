@@ -280,12 +280,8 @@ PrefabInstance:
       value: Fluffy Cloud (3)
       objectReference: {fileID: 0}
     - target: {fileID: 2246830062197501283, guid: ecdfb6ec688db9646a1c4fac9aa326ee, type: 3}
-      propertyPath: minX
-      value: -15
-      objectReference: {fileID: 0}
-    - target: {fileID: 2246830062197501283, guid: ecdfb6ec688db9646a1c4fac9aa326ee, type: 3}
       propertyPath: startX
-      value: 10
+      value: 13
       objectReference: {fileID: 0}
     - target: {fileID: 3777769699242593124, guid: ecdfb6ec688db9646a1c4fac9aa326ee, type: 3}
       propertyPath: m_LocalPosition.x
